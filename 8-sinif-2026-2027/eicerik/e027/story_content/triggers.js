@@ -2,64 +2,64 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "62hwzqgN6sU":
+      case "6LPbBouqdtb":
         Script1();
         break;
-      case "6WYUWkCpgrz":
+      case "5q6xfdMFBc6":
         Script2();
         break;
-      case "5qxbmPvaEAK":
+      case "5zccc8BaUpk":
         Script3();
         break;
-      case "5uuTK1MgF15":
+      case "5bZsTZUHKV9":
         Script4();
         break;
-      case "6nutdlMosvJ":
+      case "64KJ6D0rK3Y":
         Script5();
         break;
-      case "6VpMNs18OUR":
+      case "69xfu8kevDx":
         Script6();
         break;
-      case "6ZtqLMlFwey":
+      case "6RrPvK5lro7":
         Script7();
         break;
-      case "63YnpNs1On6":
+      case "6qBPcusL54a":
         Script8();
         break;
-      case "6YxD8Mls4my":
+      case "5X2fdSRT8ud":
         Script9();
         break;
-      case "684HLgiIkSo":
+      case "6JlE9V8yIC4":
         Script10();
         break;
-      case "5XomqaMr0Vg":
+      case "6JGfDbUjBEM":
         Script11();
         break;
-      case "5r4BqT41bLO":
+      case "5u0HfLjRtpC":
         Script12();
         break;
-      case "5wxLtYaiPTF":
+      case "6WDLJDN2Uzq":
         Script13();
         break;
-      case "5gzn7pwlE9O":
+      case "5qmLUWxGsKR":
         Script14();
         break;
-      case "6J4FYvNsiBf":
+      case "6oYzrnp9A5T":
         Script15();
         break;
-      case "5ie3XXndi56":
+      case "6B1UZiLg1VH":
         Script16();
         break;
-      case "6n00BpWDWf0":
+      case "5h7rCfOrKDx":
         Script17();
         break;
-      case "5z0bT7Qd3wP":
+      case "6UovpHvjXM6":
         Script18();
         break;
-      case "64fAAtvYyZx":
+      case "5h2w4vA2aRW":
         Script19();
         break;
-      case "6FmjAoaA7h7":
+      case "6rdLI3mZqkT":
         Script20();
         break;
   }
